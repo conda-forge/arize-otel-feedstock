@@ -1,5 +1,5 @@
 context:
-  version: "0.14.1"
+  version: "0.14.2"
 
 package:
   name: arize-otel
@@ -7,9 +7,9 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/a/arize-otel/arize_otel-${{ version }}.tar.gz
-    sha256: 1d609d35b21a2538307fe293a8193d876159d8f669cb76befee98f543db53875
+    sha256: 9581f5b6e9d79f201fa7e9bc16e13aa2b6d2d5ede4965d5a30367d214a15d35f
   - url: https://github.com/Arize-ai/arize-otel-python/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 5a905003f18f58909ab4f27970f86624d0e8cbb3e3c44ef7eb4e38eba330694b
+    sha256: 98a0b9d4d85391d59eb3bdbe1cacbb41ba34d2d438dcffff719face767b8942b
     target_directory: upstream_tests
 
 build:
@@ -35,7 +35,7 @@ requirements:
 tests:
   - python:
       imports:
-      - arize.otel
+        - arize.otel
       pip_check: true
       python_version:
         - ${{ python_min }}.*
